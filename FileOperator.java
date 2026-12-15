@@ -11,16 +11,16 @@ public class FileOperator {
     public ArrayList<String> getStringData(String filename) {
         ArrayList<String> list = new ArrayList<>(); 
         try{
-        myFile = new File(fileName);
-        FileReader = new Scanner(myFile);
+            myFile = new File(fileName);
+            FileReader = new Scanner(myFile);
         
         
-        while(fileReader.hasNextLine()){
-            list.add(fileReader.nextLine());
+            while(fileReader.hasNextLine()){
+                list.add(fileReader.nextLine());
         }
-    }catch(Exception e){
-        System.out.println(e.getMessage());
-    }
+        }catch(Exception e){
+            System.out.println(e.getMessage());
+        }
         return list;
     }
 }
