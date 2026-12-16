@@ -19,6 +19,11 @@ public class SocialMedia {
 
     public int postsWithLength(int minLength) {
         int count = 0;
+        // for (int i = 0; i < posts.size(); i++) {
+        //     if (posts.get(i).length() >= minLength) {
+        //         count++;
+        //     }
+        // }
         for (String post : posts) {
             if (post.length() >= minLength) {
                 count++;
@@ -43,7 +48,7 @@ public class SocialMedia {
         SocialMedia sample1 = new SocialMedia("sample1.txt");
 
         // Test postsWithLength 50 then 70
-        System.out.println("Posts with at least 50 characters: " + sample1.postsWithLength(50));
+        System.out.println("Posts with at least 25 characters: " + sample1.postsWithLength(25));
         System.out.println("Posts with at least 70 characters: " + sample1.postsWithLength(70));
 
         // Test postsWithHashtag Java
